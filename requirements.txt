@@ -1,0 +1,19 @@
+numpy>=1.26
+pandas>=2.2
+scipy>=1.13
+pyarrow>=15.0
+requests>=2.32
+python-dotenv>=1.0
+catboost>=1.2.7
+scikit-learn>=1.4
+matplotlib>=3.8
+tqdm>=4.66
+# Phase-5 5.19 - production forecast service. Optional: only needed if you run
+# `uvicorn service.app:app`. The training pipeline does not import fastapi.
+fastapi>=0.115
+uvicorn>=0.30
+pydantic>=2.7
+# Phase-6 6.4 - Streamlit dashboard (ui/app.py). Optional: only needed for the
+# UI; the backtest CLI itself depends only on pandas/numpy/scipy.
+streamlit>=1.40
+plotly>=6.0
